@@ -1,0 +1,20 @@
+{
+  "name": "schedule-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --remote",
+    "deploy": "wrangler deploy",
+    "d1:migrate:local": "wrangler d1 migrations apply schedule-db --local",
+    "d1:migrate:remote": "wrangler d1 migrations apply schedule-db --remote"
+  },
+  "dependencies": {
+    "hono": "^4.6.9"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260522.0",
+    "typescript": "^5.8.3",
+    "wrangler": "^4.16.1"
+  }
+}

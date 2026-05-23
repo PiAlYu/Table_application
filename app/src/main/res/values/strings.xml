@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">Учебное расписание</string>
+    <string name="settings">Настройки</string>
+    <string name="admin_mode">Админ</string>
+    <string name="schedule_tab">Расписание</string>
+    <string name="coloring_tab">Раскраска</string>
+    <string name="server_url">URL сервера</string>
+    <string name="read_key">Ключ чтения</string>
+    <string name="write_key">Ключ записи</string>
+    <string name="group">Группа</string>
+    <string name="save_settings">Сохранить настройки</string>
+    <string name="load_groups">Загрузить группы</string>
+    <string name="no_group_selected">Группа не выбрана</string>
+    <string name="day_of_week">День недели</string>
+    <string name="start_time">Время начала (HH:MM)</string>
+    <string name="subject">Предмет и преподаватель</string>
+    <string name="add_pair">Добавить пару</string>
+    <string name="notify">Уведомлять</string>
+    <string name="notify_by_color">Уведомлять по цвету</string>
+    <string name="apply_notifications">Применить уведомления для выбранной важности</string>
+    <string name="filter">Фильтр</string>
+    <string name="importance_threshold">Порог важности</string>
+    <string name="select_color_hint">Выберите цвет на шкале, чтобы задать важность</string>
+    <string name="loading">Загрузка...</string>
+    <string name="error_prefix">Ошибка: %1$s</string>
+    <string name="bell_content_description">Индивидуальное уведомление</string>
+    <string name="delete">Удалить</string>
+    <string name="soon_pair">Скоро пара: %1$s</string>
+    <string name="starts_at">Начало в %1$s</string>
+    <string name="notification_channel_name">Учебное расписание</string>
+    <string name="notification_channel_description">Уведомления о ближайших парах</string>
+    <string name="time_format_error">Введите время в формате HH:MM</string>
+    <string name="group_required">Укажите группу</string>
+    <string name="subject_required">Укажите предмет</string>
+    <string name="choose_day">Выберите день</string>
+    <string name="update_success">Обновлено</string>
+    <string name="settings_saved">Настройки сохранены</string>
+    <string name="importance_range">Диапазон важности</string>
+    <string name="from_value">От: %.2f</string>
+    <string name="to_value">До: %.2f</string>
+    <string name="cancel">Отмена</string>
+    <string name="apply">Применить</string>
+    <string name="refresh">Обновить</string>
+    <string name="no_entries">Нет занятий</string>
+    <string name="admin_entries">Пары группы</string>
+    <string name="importance">Важность</string>
+    <string name="selected_day">Выбран день: %1$s</string>
+    <string name="edit">Изменить</string>
+    <string name="schedule_channel_id">schedule_channel</string>
+    <string name="notifications_disabled_hint">Включите разрешение на уведомления в системе</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="open_admin">Открыть админ-режим</string>
+    <string name="color_picker_dialog">Выбор диапазона важности</string>
+    <string-array name="days_short">
+        <item>Пн</item>
+        <item>Вт</item>
+        <item>Ср</item>
+        <item>Чт</item>
+        <item>Пт</item>
+        <item>Сб</item>
+        <item>Вс</item>
+    </string-array>
+    <string-array name="days_full">
+        <item>Понедельник</item>
+        <item>Вторник</item>
+        <item>Среда</item>
+        <item>Четверг</item>
+        <item>Пятница</item>
+        <item>Суббота</item>
+        <item>Воскресенье</item>
+    </string-array>
+</resources>
